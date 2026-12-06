@@ -16,7 +16,7 @@ The server binds to loopback only. There is no authentication, remote service, D
 
 - Multiple trips and trip members represented as local planner labels, not accounts
 - Packing checklist and shared supply tracking
-- Campsite dimensions and interactive placement preview with boundary and overlap checks
+- Campsite dimensions and coordinate-based placement preview with boundary and overlap checks
 - Lineup and schedule conflict detection
 - Group expense splitting and settlement calculations
 - Meal planning, travel plans, and general safety notes
@@ -26,4 +26,4 @@ This is a browser port, not an exact clone of the Expo UI. It does not provide l
 
 Source feature concepts and budget/grid calculations derive from the existing Fest project. AI-agent instructions, thesis-demo tooling, Supabase configuration, operational fixtures, and original git history are not included. The source was adapted with AI assistance; no claim of third-party project eligibility is made.
 
-License: pending confirmation of the rights holder's chosen distribution terms. No third-party source libraries are bundled.
+The destination repository includes an MIT LICENSE file. The rights holder should confirm that the license covers the adapted source. No third-party source libraries are bundled.
